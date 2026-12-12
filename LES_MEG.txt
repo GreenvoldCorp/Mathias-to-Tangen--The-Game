@@ -1,0 +1,29 @@
+MATHIAS TO TANGEN – V1.8
+
+1. Pakk ut hele ZIP-mappen.
+2. Åpne index.html i Chrome eller Edge.
+3. Lagring fra tidligere versjoner (m2t4) fungerer fortsatt.
+4. Ikke flytt index.html ut av mappen. Bildene ligger i img/.
+
+NYTT I V1.8
+- Nye bilder i img/ (mathias0-4, julian og de fire partnerne). Kassearbeider-bildet tegnes i bildets egen proporsjon.
+- Bakgrunnsmusikk for hvert nivå: Råde country, Rygge folkelig (vals), Manstad pop, Fredrikstad jazz, Barcode himmelsk.
+  Musikken er laget i nettleseren og starter ved første klikk. Black Friday-musikken overstyrer mens den pågår.
+- Josef Le Parfum: skjult parfyme som låses opp når du når Barcode. Dyrest og mest eksklusiv, står i egen gylden hylle.
+  Bare de rikeste kundene (Velstående) og testere har interesse av den.
+- Lyd når en side quest dukker opp, fullføres eller feiler.
+- Sikkerhetsvakter (Butikk-fanen, opptil 4). Av og til blir butikken ranet (første gang etter ca. 5 min, deretter hvert 8.-16. minutt).
+  Sjanse for å stoppe ranet: 0 vakter 0 %, 1 vakt 60 %, 2 vakter 85 %, 3 vakter 95 %, 4 vakter 100 %.
+  Stoppes ranet får du Lættis-Coins (15-30 LC). Lykkes det, mister du 20 % av pengene i butikken.
+  Vaktene nullstilles ved hver date. Test med en gang: åpne konsollen (F12) og skriv startRobbery().
+- Rettet: lager på hyllene ble nullstilt hver gang man lastet siden på nytt.
+
+NYTT I V1.7
+- Færre emojier: kundene viser bare sinne, tips og selfie, og maks tre bobler samtidig.
+- Bodil Blå har fått portrett (img/partner_bodil.png).
+- Bildene til kassearbeiderne ligger nå helt fritt, i riktig proporsjon.
+- Datene koster penger i stedet for tid. Summen er satt slik at hver date tar omtrent ti minutter å spare til.
+  Inntektsmultiplikatoren (x2,5 / x4,5 / x8 / x16) gjelder som før.
+- Lokalet oppgraderes for hver date: slitent og skittent i Råde, så ryddig, lunt, luksuriøst og til slutt himmelsk.
+- Black Friday: sjelden hendelse (ca. hvert 6.-14. minutt) med rush, -20 % og energisk musikk.
+  Skru lyden av/på med knappen under spillet. Vil du teste med en gang: åpne konsollen (F12) og skriv startBlackFriday().
